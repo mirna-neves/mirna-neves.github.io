@@ -38,6 +38,7 @@
 
   .project{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
            display:grid;grid-template-columns:1.25fr 1fr}
+  .project + .project{margin-top:20px}
   .project .body{padding:28px}
   .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
        color:var(--accent-ink);background:#e8f1fc;padding:4px 10px;border-radius:999px;margin-bottom:12px}
@@ -47,7 +48,6 @@
   .stats{background:#1b1b1b;color:#fff;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-content:center}
   .stat .v{font-family:Georgia,"Iowan Old Style","Times New Roman",serif;font-size:34px;font-weight:700;line-height:1}
   .stat .l{font-size:13px;color:#c9c9c9;margin-top:6px;line-height:1.35}
-  .more{margin-top:18px;color:var(--ink2);font-size:15px}
 
   .about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
   .about p{margin:0 0 16px}
@@ -91,7 +91,7 @@
       connected vehicles, most recently leading a 14-person team behind the commercial fleet telematics and
       API platform. Below is independent analytics work built on public data.</p>
     <div class="cta">
-      <a class="btn primary" href="/vehicle-defect-early-warning/">View the featured project</a>
+      <a class="btn primary" href="#work">View my projects</a>
       <a class="btn ghost" href="#contact">Get in touch</a>
     </div>
   </header>
@@ -120,7 +120,8 @@
         <div class="stat"><div class="v">~2×</div><div class="l">recall likelihood after an alert vs. base rate</div></div>
       </div>
     </article>
-        <article class="project" style="margin-top:20px">
+
+    <article class="project">
       <div class="body">
         <span class="tag">Live dashboard</span>
         <h3>Did the 2026 World Cup create lasting soccer fans?</h3>
@@ -134,10 +135,10 @@
         </div>
       </div>
       <div class="stats">
-        <div class="stat"><div class="v">30</div><div class="l">MLS clubs, 15 host vs 15 non-host markets</div></div>
+        <div class="stat"><div class="v">30</div><div class="l">MLS clubs, host vs non-host markets</div></div>
         <div class="stat"><div class="v">4 yrs</div><div class="l">of daily fan-interest data, 2023–2026</div></div>
-        <div class="stat"><div class="v">XX%</div><div class="l">REPLACE: your headline result</div></div>
-        <div class="stat"><div class="v">p = X.XX</div><div class="l">permutation test, host vs non-host</div></div>
+        <div class="stat"><div class="v">+25%</div><div class="l">typical rise in club interest after the World Cup</div></div>
+        <div class="stat"><div class="v">p = 0.59</div><div class="l">no extra lift in host cities (robust test)</div></div>
       </div>
     </article>
   </section>
@@ -167,7 +168,6 @@
 
   <section>
     <h2>Education &amp; credentials</h2>
-    <p class="sub">&nbsp;</p>
     <div class="creds">
       <div class="cred"><b>DBA, AI &amp; Machine Learning</b><span>Walsh College · in progress</span></div>
       <div class="cred"><b>MBA</b><span>Wayne State University</span></div>
